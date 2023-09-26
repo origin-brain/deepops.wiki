@@ -29,3 +29,33 @@ It's time to develop our new datasource plugin, enter the source code directory 
 Let's look at `index.ts`.
 
 ### index.ts
+
+```js
+const vmComponents: DatasourcePluginComponents = {
+    datasourceEditor: DatasourceEditor,
+    variableEditor:VariableEditor,
+    queryEditor: QueryEditor,
+    
+    // defined in query_runner.ts
+    runQuery: runQuery,
+    testDatasource: testDatasource,
+    replaceQueryWithVariables: replaceQueryWithVariables,
+    queryVariableValues: queryVariableValues,
+    queryAlerts: queryAlerts,
+}
+
+export default  vmComponents
+```
+
+This file export all the api of `victoriaMetrics1` plugin that Datav requires, including: 
+
+- datasourceEditor: used when create/edit datasource
+
+<img width="610" alt="image" src="https://github.com/data-observe/datav/assets/7036754/ae6c28c9-f48a-483e-b959-94a84600b61d">
+
+The `URL` field in above image is defined in `DatasourceEdtitor`, other fields are common fields which defined in `ui/src/views/datasource/Editor.tsx`.
+
+- variableEditor: used when create/edit variables, for querying variables from datasource
+
+![image](https://github.com/data-observe/datav/assets/7036754/b7bc5dc5-cf4a-4283-a3b5-1d9d47c4bfca)
+
