@@ -20,7 +20,7 @@ const panelComponents: PanelPluginComponents = {
 export default  panelComponents
 ```
 
-This file export all the api of `canclestick1` plugin that Datav requires, including: 
+This file export all the api of `candlestick1` plugin that Datav requires, including: 
 
 - `panel`: the main panel component, used for render this panel
 - `editor`: when you open the panel editor, the options pane in the right is rendered with this
@@ -28,3 +28,13 @@ This file export all the api of `canclestick1` plugin that Datav requires, inclu
 <img width="516" alt="image" src="https://github.com/data-observe/datav/assets/7036754/614d901b-06d7-4ffb-977d-a2d639644117">
 
 As show above, this options editor is rendered by our `editor` component, but you should notice that first three sections (`Basic Setting`, `Built-in plugins`, `External plugins`) are common settings, they are not defined in each plugins but in `ui/src/views/dashboard/edit-panel/PanelSettings.tsx`. 
+
+- `overrideEditor`: This defines the **overrides items** in the overrides editor for panel
+
+![image](https://github.com/data-observe/datav/assets/7036754/6657936c-c2af-4682-8ccb-293fea8d19de)
+
+The override editor skeleton is defined in ``ui/src/views/dashboard/edit-panel/PanelOverrides.tsx`
+
+- `overrideRules`:  defines the **overrides rules** in the overrides editor for panel
+
+![image](https://github.com/data-observe/datav/assets/7036754/34e1124e-2f29-4b99-a325-5d480e91c7cf)
