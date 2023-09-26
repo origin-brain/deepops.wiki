@@ -49,21 +49,28 @@ export default  vmComponents
 
 This file export all the api of `victoriaMetrics1` plugin that Datav requires, including: 
 
-- datasourceEditor: used when create/edit datasource
+- **datasourceEditor**: used in creating/editing datasource
 
-<img width="610" alt="image" src="https://github.com/data-observe/datav/assets/7036754/ae6c28c9-f48a-483e-b959-94a84600b61d">
+     <img width="610" alt="image" src="https://github.com/data-observe/datav/assets/7036754/ae6c28c9-f48a-483e-b959-94a84600b61d">
 
-The `URL` field in above image is defined in `DatasourceEdtitor`, other fields are common fields which defined in `ui/src/views/datasource/Editor.tsx`.
+     The `URL` field in above image is defined in `DatasourceEdtitor`, other fields are common fields which defined in `ui/src/views/datasource/Editor.tsx`.
 
-- variableEditor: used when create/edit variables, for querying variables from datasource
+- **variableEditor**: used in creating/editing variables, defines how to get variables from datasource
 
-![image](https://github.com/data-observe/datav/assets/7036754/b7bc5dc5-cf4a-4283-a3b5-1d9d47c4bfca)
+     ![image](https://github.com/data-observe/datav/assets/7036754/b7bc5dc5-cf4a-4283-a3b5-1d9d47c4bfca)
 
-The area around with red line is defined in our `VaribleEditor`
+     The area around with red line is defined in our `VaribleEditor`
 
-- queryEditor: use in panel editor, for query panel data from datasource
+- **queryEditor**: use in panel editor, defines how to query panel data from datasource
 
-![image](https://github.com/data-observe/datav/assets/7036754/f0b3331c-cb77-45f9-899f-d205ab298d47)
+     ![image](https://github.com/data-observe/datav/assets/7036754/f0b3331c-cb77-45f9-899f-d205ab298d47)
 
-The area around with red line is defined in `QueryEditor`
+     The area around with red line is defined in `QueryEditor`
 
+- **runQuery**: this function executes the query and get data from datasource
+     
+     ```js
+      const res: any = await requestApi.get(`/proxy/${ds.id}/api/v1/query_range?query=${q.metrics}&start=${alignedStart}&end=${end}&step=${q.interval}`)
+     ```
+
+     
