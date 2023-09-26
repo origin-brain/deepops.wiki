@@ -62,5 +62,13 @@ dispatch(PanelForceRebuildEvent + panel.id)
 
 ### Some editior components
 
-Datav has provide a lot of comoponents for you to use in your own plugins, such as ThresholdEditor, 
+Datav has provide a lot of components for you to use in your own plugins, such as ThresholdEditor, some of them are placed in `ui/src/views/dashboard/plugins/components`, and others are defined at `ui/src/components`, you can search built-in panels for detail usage.
+
+<img width="260" alt="image" src="https://github.com/data-observe/datav/assets/7036754/0f0ef512-08fe-4882-9c22-82679e72776e">
+
+**These components can also be used in OverrideEdtiro.**
+
+
+
+
 
