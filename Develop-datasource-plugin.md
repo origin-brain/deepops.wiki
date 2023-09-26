@@ -85,6 +85,6 @@ This file export all the api of `victoriaMetrics1` plugin that Datav requires, i
 
 - **queryVariableValues**: assuming you have a variable named `test`, its values are get from datasource `victoriaMetrics1`, then the query logic is defined in `queryVariableValues`
 
-
+- **queryAlerts**: query alerts from datasource and render the result in `Alert` panel or `Graph` panel which correlate with alerts
 
 
