@@ -43,5 +43,8 @@ The override editor skeleton is defined in ``ui/src/views/dashboard/edit-panel/P
 
 <img src="https://github.com/data-observe/datav/assets/7036754/5bc32f10-8832-40e8-8783-d252a847b8df" width="500" />
 
+- `mockDataForTestDataDs`: provide mock data for TestData datasource, in most cases this should be SeriesData format, including our `candlestick1` panel
+
+<img src="https://github.com/data-observe/datav/assets/7036754/d8e1afe3-9c83-43db-9173-ad57b2981524" width="500" />
 
 
