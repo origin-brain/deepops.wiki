@@ -27,7 +27,22 @@ go run buildPlugins.go
 2023/09/26 09:49:08 Generate panel plugins file successfully!
 ```
 
-That's super easy, at this time, our new plugin `candlestick1` is installed, you can develop this plugin now, but before 
-
+That's super easy, at this time, our new plugin `candlestick1` is installed, you can develop this plugin now, but before start, we need to understand what has happened after calling the script.
 
 ## Installed plugin files
+
+The the install process, the files of external plugin has been installed to several places:
+
+1. `DATAV_ROOT/ui/public/plugins/external/panel`, plugin icon and meta data are installed in this directory
+
+<img width="236" alt="image" src="https://github.com/data-observe/datav/assets/7036754/18449be0-92c3-4ed3-98ea-df1f675fa4f3">
+
+open `plugins.json`, you should see the metadata as below: 
+
+```json
+[{"type":"candlestick"},{"type":"candlestick1"}]
+```
+
+This will tell Datav: there are currently two external panel plugins been installed, some readers may notice that: **plugin directory, plugin icon and plugin type, they all have the same names**.
+
+
