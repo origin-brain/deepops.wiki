@@ -9,22 +9,21 @@ Enter `DATAV_ROOT/ui/external-plugins/datasource` directory, copy the `victoriaM
 
 <img width="157" alt="image" src="https://github.com/data-observe/datav/assets/7036754/19854ea5-8055-4324-b29d-7ed739e7697e">
 
-
-<img width="272" alt="WeChat57537860b8344618b823a0ead56920cf" src="https://github.com/data-observe/datav/assets/7036754/7506d44a-15b9-45bc-a46d-da7ef7e72fa2">
-
-Now you should have a code layout as above, next, rename `candlestick1/candlestick.svg` to `candlestick1/candlestick1.svg`. **In datav , the icon of external plugin must has a same name as plugin directory for automatically install**.
-
-<img width="157" alt="image" src="https://github.com/data-observe/datav/assets/7036754/d392a8fe-3b74-494b-82b7-6e55946dc5ec">
-
-## Install plugin
-
-Since we have prepared our plugin source codes, now let's install it to the source code of Datav.
-
-Execute the script in `DATAV_ROOT/ui/external-plugins` :
+Then enter `DATAV_ROOT/ui/external-plugins` and run `buildPlugins.go` to install external plugins:
 
 ```bash
 go run buildPlugins.go
 2023/09/26 09:49:08 Generate panel plugins file successfully!
 ```
 
-That's super easy, at this time, our new plugin `candlestick1` is installed, you can develop this plugin now, but before start, we need to understand what has happened after calling the script.
+Now the new plugin is already installed, you can try to use it to create a new datasource.
+
+<img width="589" alt="image" src="https://github.com/data-observe/datav/assets/7036754/f867c8a5-c7c5-4b46-9e38-7a4608e76529">
+
+## Develop plugin
+
+Now enter the source code directory of the new plugin : `ui/src/views/dashboard/plugins/external/datasource/victoriaMetrics`. 
+
+<img width="236" alt="image" src="https://github.com/data-observe/datav/assets/7036754/316251b9-f64a-4314-8249-44a703e253e1">
+
+Let's look at
