@@ -16,14 +16,16 @@ go run buildPlugins.go
 2023/09/26 09:49:08 Generate panel plugins file successfully!
 ```
 
-Now the new plugin is already installed, you can try to use it to create a new datasource.
+Now the new plugin is already created, you can try to use it to create a new datasource.
 
 <img width="589" alt="image" src="https://github.com/data-observe/datav/assets/7036754/f867c8a5-c7c5-4b46-9e38-7a4608e76529">
 
 ## Develop plugin
 
-Now enter the source code directory of the new plugin : `ui/src/views/dashboard/plugins/external/datasource/victoriaMetrics`. 
+It's time to develop our new datasource plugin, enter the source code directory of the new plugin : `ui/src/views/dashboard/plugins/external/datasource/victoriaMetrics`. 
 
 <img width="236" alt="image" src="https://github.com/data-observe/datav/assets/7036754/316251b9-f64a-4314-8249-44a703e253e1">
 
-Let's look at
+Let's look at `index.ts`.
+
+### index.ts
