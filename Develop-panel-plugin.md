@@ -1,4 +1,7 @@
-We have created a `candlestick1` panel in previous doc, in this doc, let's add some tiny features to it.
+We have created a `candlestick1` panel in previous doc, in this doc, let's see some key points in it.
+
+
+## index.ts
 
 First open `index.ts` in `DATAV_ROOT/ui/src/views/dashboard/plugins/external/panel/candlestick1`, you shoud see below content: 
 
@@ -47,4 +50,17 @@ The override editor skeleton is defined in ``ui/src/views/dashboard/edit-panel/P
 
 <img src="https://github.com/data-observe/datav/assets/7036754/d8e1afe3-9c83-43db-9173-ad57b2981524" width="500" />
 
+## Editor.tsx
+
+### Force panel to rebuild
+
+Sometimes, change an option can not trigger the chart library which panel uses to re-render, so we need a way to rebuild the panel and chart library :
+
+```js
+dispatch(PanelForceRebuildEvent + panel.id)
+```
+
+### Some editior components
+
+Datav has provide a lot of comoponents for you to use in your own plugins, such as ThresholdEditor, 
 
