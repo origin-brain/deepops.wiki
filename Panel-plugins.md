@@ -12,6 +12,22 @@ First, enter `DATAV_ROOT/ui/external-plugins/panel` directory, you should see th
 
 <img width="272" alt="WeChat57537860b8344618b823a0ead56920cf" src="https://github.com/data-observe/datav/assets/7036754/7506d44a-15b9-45bc-a46d-da7ef7e72fa2">
 
-Now you should have a code layout as above, next, rename `candlestick1/candlestick.svg` to `candlestick1/candlestick1.svg`. **In datav , icon of external plugin must has a same name as plugin directory**.
+Now you should have a code layout as above, next, rename `candlestick1/candlestick.svg` to `candlestick1/candlestick1.svg`. **In datav , the icon of external plugin must has a same name as plugin directory for automatically install**.
+
+<img width="157" alt="image" src="https://github.com/data-observe/datav/assets/7036754/d392a8fe-3b74-494b-82b7-6e55946dc5ec">
+
+## Install plugin
+
+Since we have prepared our plugin source codes, now let's install it to the source code of Datav.
+
+Execute the script in `DATAV_ROOT/ui/external-plugins` :
+
+```bash
+go run buildPlugins.go
+2023/09/26 09:49:08 Generate panel plugins file successfully!
+```
+
+That's super easy, at this time, our new plugin `candlestick1` is installed, you can develop this plugin now, but before 
+
 
 ## Installed plugin files
