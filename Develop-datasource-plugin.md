@@ -73,4 +73,8 @@ This file export all the api of `victoriaMetrics1` plugin that Datav requires, i
       const res: any = await requestApi.get(`/proxy/${ds.id}/api/v1/query_range?query=${q.metrics}&start=${alignedStart}&end=${end}&step=${q.interval}`)
      ```
 
-     
+- **testDatasource**: test datasource connect status, used in creating/editing datasource
+
+    ![image](https://github.com/data-observe/datav/assets/7036754/b568e7dd-01f6-420e-b1d5-95afce98c366)
+        
+- **replaceQueryWithVariables**     
