@@ -77,4 +77,14 @@ This file export all the api of `victoriaMetrics1` plugin that Datav requires, i
 
     ![image](https://github.com/data-observe/datav/assets/7036754/b568e7dd-01f6-420e-b1d5-95afce98c366)
         
-- **replaceQueryWithVariables**     
+- **replaceQueryWithVariables**: defines how to replace query with variables before executing `runQuery`
+
+    ![image](https://github.com/data-observe/datav/assets/7036754/e788333d-29fd-43f4-bb0e-ca2a37c26c6a)
+    
+    As shown in above image, the `${job}` variable will be replaced in our `replaceQueryWithVariables` function
+
+- **queryVariableValues**: assuming you have a variable named `test`, its values are get from datasource `victoriaMetrics1`, then the query logic is defined in `queryVariableValues`
+
+
+
+
