@@ -59,3 +59,11 @@ The `URL` field in above image is defined in `DatasourceEdtitor`, other fields a
 
 ![image](https://github.com/data-observe/datav/assets/7036754/b7bc5dc5-cf4a-4283-a3b5-1d9d47c4bfca)
 
+The area around with red line is defined in our `VaribleEditor`
+
+- queryEditor: use in panel editor, for query panel data from datasource
+
+![image](https://github.com/data-observe/datav/assets/7036754/f0b3331c-cb77-45f9-899f-d205ab298d47)
+
+The area around with red line is defined in `QueryEditor`
+
