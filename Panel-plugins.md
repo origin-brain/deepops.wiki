@@ -6,10 +6,12 @@ The simplest way of creating a panel plugin is just copy a existing external plu
 
 You can copy [demo](https://github.com/data-observe/panel-plugin-demo) plugin for start, because it is a very simple and clean plugin, but our goal is to create a `canclestick1` plugin, so we should copy the `candlestick` plugin directory for start.
 
+### create candlestick1 directory
+
 First, enter `DATAV_ROOT/ui/external-plugins/panel` directory, you should see there is already a `candlestick` panel in it, let's copy this panel and rename to `candlestick1`.
 
 <img width="272" alt="WeChat57537860b8344618b823a0ead56920cf" src="https://github.com/data-observe/datav/assets/7036754/7506d44a-15b9-45bc-a46d-da7ef7e72fa2">
 
-
+Now you should have a code layout as above, next, rename `candlestick1/candlestick.svg` to `candlestick1/candlestick1.svg`. **In datav , icon of external plugin must has a same name as plugin directory**.
 
 ## Installed plugin files
