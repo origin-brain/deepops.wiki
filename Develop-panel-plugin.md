@@ -31,17 +31,17 @@ As show above, this options editor is rendered by our `editor` component, but yo
 
 - `overrideEditor`: This defines the **overrides items** in the overrides editor for panel
 
-![image](https://github.com/data-observe/datav/assets/7036754/6657936c-c2af-4682-8ccb-293fea8d19de)
+<img src="https://github.com/data-observe/datav/assets/7036754/6657936c-c2af-4682-8ccb-293fea8d19de" width="500" />
 
 The override editor skeleton is defined in ``ui/src/views/dashboard/edit-panel/PanelOverrides.tsx`
 
 - `overrideRules`:  defines the **overrides rule names** in the overrides editor for panel
 
-![image](https://github.com/data-observe/datav/assets/7036754/34e1124e-2f29-4b99-a325-5d480e91c7cf)
+<img src="https://github.com/data-observe/datav/assets/7036754/34e1124e-2f29-4b99-a325-5d480e91c7cf" width="500" />
 
 - `getOverrideTargets`: defines the **overrides target names** in the overrides editor for panel
 
-![image](https://github.com/data-observe/datav/assets/7036754/5bc32f10-8832-40e8-8783-d252a847b8df)
+<img src="https://github.com/data-observe/datav/assets/7036754/5bc32f10-8832-40e8-8783-d252a847b8df" width="500" />
 
 
 
