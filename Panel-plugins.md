@@ -84,3 +84,11 @@ Since we have just installed this plugin, before start to develop, let's view it
 In UI directory, run `vite` to start a dev server and open `http://localhost:5173`. Create a panel, then enter its panel editor, you should see :
 
 <img width="480" alt="image" src="https://github.com/data-observe/datav/assets/7036754/b39b51a6-e4b0-45fb-98d5-3e9e2928e161">
+
+You should see exactly the same as above image, let's choose `candlestick1` panel for visualization: 
+
+<img width="1466" alt="image" src="https://github.com/data-observe/datav/assets/7036754/4f32cbcf-8a3d-4bb8-8d3a-d6561e10610a">
+
+Nice, it works as expected, now it's time for some develoment.
+
+
